@@ -1,0 +1,80 @@
+
+Caves of Qud Modding Jam: reanimated Monster Mash
+https://itch.io/jam/caves-of-qud-modding-jam-4
+
+ideas!
+
+starmie with legs?
+  - give all creatures legs? ^^
+
+pokemon?
+- multiple pets
+- bringing them back and forth
+  - no balls! (nintendo might be watching)
+- bring back hampesper!! - integrate monster catcher mod?
+  - if we try to do a bunch of hampesper sized mods, that's like n * as much work as we did last time
+
+can we take the code which makes something a pet, and adapt it / hook into it to add new pets during gameplay?
+- does that do anything?
+- maybe a pet is just a follower you start with
+
+hampesper story mod *
+  - adding a whole quest line
+  - zombie hampesper??
+  - pet/npc/playing them?
+    - is hampesper evil?? would she try to take over your body and dominate you, leaving you as just a hampster??
+    - could lead to some form of merging where you gain hampesper's powers?
+    - who is the real monster???
+    - brancing paths at end of quest?
+      - player becomes hampesper, og character is now a normal hampster
+        - either could be you continue as hampster or bad end ("you became a tiny hampster and lived out your days in a hampster ball.")
+          - maybe prompt to give up (ends run as above) or try to continue as a literal hampster
+        - keep hampesper stuff? e.g. psionic skills, floating weapon
+      - put down hampesper 😨
+        - optionally you encode hampesper's psyche and gain her psychic powers (kills her)
+      - beneficial ending - go seperate ways (hampespers story continues eleswhere) - acquire a gift?
+  - quest structure? try to limit complexity
+    - maybe straightforward structure of finding all the macguffins (hampesper's psychic apparatus?)
+    - benevolent/evil hampesper meter (who is the real monster!) depending on how you resolve steps
+      - affect quest resolution
+    - steps can be in series or in parallel
+    - steps are to locate and retrieve the Essential Hampster Supplies (psionic )
+  quest rewards:
+  - Mental aggregator (high sell value otherwise useless tinfoil hat)
+
+planning!
+
+Adding a questline
+- technical
+  - some can be done via xml, some may need scripting
+- story
+  - hook into "A Signal in the Noise" main story quest to prompt start of hampesper quest
+    - at this point hampesper decides you may be worthy
+  - trigger stilt pilgrim style text from hampesper (should also appear in message log) which prompts them to talk to her to start the quest
+  - must find powerful items to buff hampesper
+    - exercise wheel (psionic wheel) - strengthens their body +toughness
+    - hide box (cerebro) - keeps hampesper hidden from girsh +willpower, -glimmer
+    - (tubular emitter) - focuses psychic powers +ego
+resolution
+- good end: you resolve to work together to defeat the girsh nephilim. hampesper tells you (some of?) their locations and you get to keep powered up hampesper as a companion.
+  - stretch target: keeping hampesper requires highest rep or high charisma, or you go separate ways.
+- bad end: hampesper tries to dominate you. either you live as a hampster or die a human. or win and defeat her. maybe you still end up a hampster though.
+  - stretch target: you may be able to talk hampesper down from dominating you (or continue with you as hampster and her as your previous body). or merge with her and gain her powers (mechanically same as defeating her).
+- super stretch ending: hampesper mecha
+
+        .     .
+      (>\---/<)
+      ,'     `.
+      /  q   p  \
+    (  >(_Y_)<  )
+      >-' `-' `-<-.
+    /  _.== ,=.,- \
+    /,    )`  '(    )
+  ; `._.'      `--<
+  :     \        |  )
+  \      )       ;_/  hjw
+  `._ _/_  ___.'-\\\
+      `--\\\
+
+
+im sorry hampesper i promise to make you extremely powerful!!
